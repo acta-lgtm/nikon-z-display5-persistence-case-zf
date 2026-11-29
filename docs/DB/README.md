@@ -422,6 +422,9 @@ This additional diagnostic dimension became important during the later stages of
 <details>
 <summary>Historical version — retained for traceability</summary>
 
+> [!NOTE]
+> **Archived Version:** This section contains the original Info-State Classification prior to adding the d19-response diagnostic dimension. It is retained solely for historical traceability. Please refer to the **Refined Info-State Classification** section above for the current definitions.
+
 As the observations progressed, multiple visually similar “Info” states
 were found to exhibit different operational behaviors depending on
 their route of entry, Display 5 configuration, overlay state,
