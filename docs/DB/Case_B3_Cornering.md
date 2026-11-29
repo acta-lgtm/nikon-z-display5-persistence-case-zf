@@ -1,6 +1,6 @@
 # <a id="caseb3"></a> Case B3: Cornering the Shadow: A Trace from the Past (Firmware Ver. 3.01)
 
-> Created: 2026-05-13 | Published: 2026-05-17 | Last Updated: 2026-06-22
+> Created: 2026-05-13 | Published: 2026-05-17 | Last Updated: 2026-11-29
 
 ---
 
@@ -132,11 +132,11 @@ beyond the threshold at which the LCD display becomes active.
 | :--- | :------------ | :------------------------------------------------------------ | :--------- | :------------------------------------------ | :------------------ | :----- | :-------- |
 | ▼ |  **Context** | **PV (OD; DP1-4=1,2,3,4; DP5=ON)**                                    |            |                                                                                               |                   |                                              |                   |
 | 1    | S0            | Open LCD monitor, then press DISP button                                                                                                     | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
-| 2    | S22           | Half-press shutter button                                                                                                                    | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
+| 2    | S22           | Half-press                                                                                                                                   | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
 | 3    | S22           | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 4    | S0            | Open LCD monitor                                                                                                                             | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
 | 5    | S22           | Press [i] button                                                                                                                             | S30        | Live View with [i] menu      | Off        |   E   | E / N / M |
-| 6    | S30           | Half-press shutter button                                                                                                                    | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
+| 6    | S30           | Half-press                                                                                                                                   | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
 | 7    | S22           | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 8    | S0            | Open LCD monitor                                                                                                                             | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
 | 9    | S22           | Press DISP button repeatedly until Display 5=Info is shown                                                                                   | S25        | Info display (explicit DP5 route; DP5 ON) | Off        |   E   | E / N / M |
@@ -148,7 +148,7 @@ beyond the threshold at which the LCD display becomes active.
 | 15   | S22           | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 16   | S0            | Open LCD monitor                                                                                                                             | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
 | 17   | S22           | Press DISP button repeatedly until Display 5=Info is shown                                                                                   | S25        | Info display (explicit DP5 route; DP5 ON) | Off        |   E   | E / N / M |
-| 18   | S25           | Half-press shutter button                                                                                                                    | S38        | Info display (persistent fixation)   | Off        | **N** | E / N / M |
+| 18   | S25           | Half-press                                                                                                                                   | S38        | Info display (persistent fixation)   | Off        | **N** | E / N / M |
 | 19   | S38           | Close LCD monitor                                                                                                                            | S37        | Info display (persistent fixation)   | Off        | **M** | E / N / M |
 | 20   | S37           | Open LCD monitor                                                                                                                             | S38        | Info display (persistent fixation)   | Off        | **M** | E / N / M |
 | 21   | S38           | Press DISP button                                                                                                                            | S1         | Live View (with DP1) | Off        |   E   | E / N / M |
@@ -211,18 +211,18 @@ beyond the threshold at which the LCD display becomes active.
 | 78   | S0            | Open LCD monitor                                                                                                                             | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
 | 79   | S22           | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 80   | S0            | Press DISP button                                                                                                                            | S7         | Info display (non-DP5 route; DP5 ON)  | Off        |   E   | E / N / M |
-| 81   | S7            | Half-press shutter button, then unpress and wait 10s                                                                                         | S0         | Nothing display                    | Off        |   E   | E / N / M |
+| 81   | S7            | Half-press, then unpress and wait 10s                                                                                                        | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 82   | S0            | Power off, then on; wait 10 s                                                                                                                | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 83   | S0            | Open LCD monitor                                                                                                                             | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
 | 84   | S22           | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 85   | S0            | Press [i] button                                                                                                                             | S4         | Info display (non-DP5 route; DP5 ON) with [i] menu   | Off        |   E   | E / N / M |
-| 86   | S4            | Half-press shutter button, then unpress and wait 10s                                                                                         | S0         | Nothing display                    | Off        |   E   | E / N / M |
+| 86   | S4            | Half-press, then unpress and wait 10s                                                                                                        | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 87   | S0            | Power off, then on; wait 10 s                                                                                                                | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 88   | S0            | Open LCD monitor                                                                                                                             | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
 | 89   | S22           | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 90   | S0            | Press [i] button                                                                                                                             | S4         | Info display (non-DP5 route; DP5 ON) with [i] menu   | Off        |   E   | E / N / M |
 | 91   | S4            | Press [i] button                                                                                                                             | S7         | Info display (non-DP5 route; DP5 ON)      | Off        |   E   | E / N / M |
-| 92   | S7            | Half-press shutter button, then unpress and wait 10s                                                                                         | S0         | Nothing display                    | Off        |   E   | E / N / M |
+| 92   | S7            | Half-press, then unpress and wait 10s                                                                                                        | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 93   | S0            | Power off, then on; wait 10 s                                                                                                                | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 94   | S0            | Open LCD monitor                                                                                                                             | S22        | Live View (with DP2) | Off        |   E   | E / N / M |
 | 95   | S22           | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M 
@@ -248,7 +248,7 @@ beyond the threshold at which the LCD display becomes active.
 | 113  | S17           | Use the Monitor mode button to set it to"Prioritize viewfinder (1 or 2)."                                                                    | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 114  | S0            | Press DISP button repeatedly until Info display is shown                                                                                     | S21        | Info display (explicit DP5 route; DP5 ON)        | Off        |   E   | E / N / M |
 | 115  | S21           | Open LCD monitor                                                                                                                             | S25        | Info display (explicit DP5 route; DP5 ON)        | Off        |   E   | E / N / M |
-| 116  | S25           | Half-press shutter button                                                                                                                    | S38        | Info display (persistent fixation)    | Off        | **N** | E / N / M |
+| 116  | S25           | Half-press                                                                                                                                   | S38        | Info display (persistent fixation)    | Off        | **N** | E / N / M |
 | 117  | S38           | Press DISP button                                                                                                                            | S1         | Live View (with DP1) | Off        |   E   | E / N / M |
 | 118  | S1            | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 119  | S0            | Power off, then on                                                                                                                           | S0         | Nothing display                    | Off        |   E   | E / N / M |
@@ -259,7 +259,7 @@ beyond the threshold at which the LCD display becomes active.
 | 124  | S15           | Release the Fn button                                                                                                                        | S1         | Live View (with DP1)                 | Off        |   E   | E / N / M |
 | 125  | S1            | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 126  | S0            | Open LCD monitor                                                                                                                             | S38        | Info display (persistent fixation)   | Off        | **N** | E / N / M |
-| 127  | S38           | Half-press shutter button                                                                                                                    | S38        | Info display (persistent fixation)   | Off        | **N** | E / N / M |
+| 127  | S38           | Half-press                                                                                                                                   | S38        | Info display (persistent fixation)   | Off        | **N** | E / N / M |
 | 128  | S38           | Close LCD monitor                                                                                                                            | S37        | Info display (persistent fixation)   | Off        | **M** | E / N / M |
 | 129  | S37           | Press and hold the Fn button                                                                                                                 | S12        | WB adjustment displayed              | Off        |   E   | E / N / M |
 | 130  | S12           | Open the LCD further (≥20°) while holding the Fn button.                                                                                     | S15        | Live View with the WB adjustment overlay    | Off                 |   E   | E / N / M |
@@ -324,7 +324,7 @@ beyond the threshold at which the LCD display becomes active.
 | 189  | S0            | Power off, then on                                                                                                                           | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 190  | S0            | Press DISP button repeatedly until Info display is shown                                                                                     | S21        | Info display (explicit DP5 route; DP5 ON)        | Off        |   E   | E / N / M |
 | 191  | S21           | Open LCD monitor (≥20°)                                                                                                                      | S25        | Info display (explicit DP5 route; DP5 ON)        | Off        |   E   | E / N / M |
-| 192  | S25           | Half-press shutter button                                                                                                                    | S38        | Info display (persistent fixation)    | Off        | **N** | E / N / M |
+| 192  | S25           | Half-press                                                                                                                                   | S38        | Info display (persistent fixation)    | Off        | **N** | E / N / M |
 | 193  | S38           | Press DISP button                                                                                                                            | S1         | Live View (with DP1) | Off        |   E   | E / N / M |
 | 194  | S1            | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 195  | S0            | Power off, then on                                                                                                                           | S0         | Nothing display                    | Off        |   E   | E / N / M |
@@ -368,11 +368,11 @@ beyond the threshold at which the LCD display becomes active.
 | 233  | S1            | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 234  | S0            | Power off, then on                                                                                                                           | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 235  | S0            | Open LCD monitor                                                                                                                             | S1         | Live View (with DP1) | Off        |   E   | E / N / M |
-| 236  | S1            | Press DISP button                                                                                                                            | S25        | Info display (explicit DP5 route; DP5 ON)             | Off        |   E   | E / N / M |
+| 236  | S1            | Press DISP button repeatedly until Info display is shown                                                                                     | S25        | Info display (explicit DP5 route; DP5 ON)             | Off        |   E   | E / N / M |
 | 237  | S25           | Press [i] button                                                                                                                             | S34        | Info display (explicit DP5 route; DP5 ON) with [i] menu   | Off        |   E   | E / N / M |
 | 238  | S34           | Power off, then on                                                                                                                           | S38        | Info display (persistent fixation)   | Off        | **N** | E / N / M |
 | 239  | S38           | Press DISP button                                                                                                                            | S1         | Live View (with DP1) | Off        |   E   | E / N / M |
-| 240  | S1            | Press DISP button; then close LCD monitor                                                                                                    | S0         | Nothing display                    | Off        |   E   | E / N / M |
+| 240  | S1            | Close LCD monitor                                                                                                                            | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | 241  | S0            | Power off, then on                                                                                                                           | S0         | Nothing display                    | Off        |   E   | E / N / M |
 | ▼ |  **Context** | **PV (OD; DP1-4=1,2,3,4; DP5=OFF)**                                      |            |                                                                                               |                   |                                              |                   |
 | 242  | S0            | In [CUSTOM SETTINGS MENU] > [d19 Custom monitor shooting display], un-check Display 5, <br> check Display  1 to 4 ; then exit                | S0 | Nothing display                               | Off                                        |   E   | E / N / M |
@@ -471,7 +471,7 @@ beyond the threshold at which the LCD display becomes active.
 | 330  | S22            | Press DISP button repeatedly until Display 5=Info is shown                                                                                   | S25        | Info display (explicit DP5 route; DP5 ON) | Off        |   E   | E / N / M |
 | 331  | S25            | Close LCD monitor                                                                                                                            | S7         | Info display (explicit DP5 route; DP5 ON) | Off        |   E   | E / N / M |
 | 332  | S7             | Open LCD monitor                                                                                                                             | S25        | Info display (explicit DP5 route; DP5 ON) | Off        |   E   | E / N / M |
-| 333  | S25            | Half-press shutter button                                                                                                                    | S38        | Info display (persistent fixation)   | Off        | **N** | E / N / M |
+| 333  | S25            | Half-press                                                                                                                                   | S38        | Info display (persistent fixation)   | Off        | **N** | E / N / M |
 | 334  | S38            | Close LCD monitor                                                                                                                            | S37        | Info display (persistent fixation)   | Off        | **N** | E / N / M |
 | 335  | S37            | Open LCD monitor                                                                                                                             | S38        | Info display (persistent fixation)   | Off        | **N** | E / N / M |
 | 336  | S38            | Press DISP button                                                                                                                            | S1         | Live View (with DP1) | Off        |   E   | E / N / M |
@@ -517,7 +517,7 @@ Steps 1–20 and 329–335
 
 * LCD Open → LCD Close → LCD Open (Steps 14–16)
 * LCD Open → Half-press shutter button → LCD Close → LCD Open (Steps 1–4)
-* LCD Open → Press [i] button → Half-press shutter button → LCD Close → LCD Open (Steps 4–8)
+* LCD Open → Press [i] button → Half-press → LCD Close → LCD Open (Steps 4–8)
 * LCD Open → Press DISP button repeatedly until Info display (Display 5) is shown → LCD Close → LCD Open (Steps 8–11)
 
 In the last sequence, although the Info display remained visible on the LCD, the persistence caused solely by closing and reopening the LCD monitor is not classified here as fixation.
@@ -525,10 +525,10 @@ However, fixation has been observed when half-press after this (Steps 329–335)
 
 **Fixation occurred**
 
-* LCD Open → Press DISP button repeatedly until Info display (Display 5) is shown → Half-press shutter button → LCD Close → LCD Open (Steps 16–20)
-* LCD Open → Press DISP button repeatedly until Info display (Display 5) is shown → LCD Close → LCD Open → Half-press shutter button → LCD Close → LCD Open (Steps 329–335)
+* LCD Open → Press DISP button repeatedly until Info display (Display 5) is shown → Half-press → LCD Close → LCD Open (Steps 16–20)
+* LCD Open → Press DISP button repeatedly until Info display (Display 5) is shown → LCD Close → LCD Open → Half-press → LCD Close → LCD Open (Steps 329–335)
 
-In this sequence, the Info display did not disappear after shutter-button half-press and remained persistent afterward. Therefore, this sequence is classified as fixation.
+In this sequence, the Info display did not disappear after half-press and remained persistent afterward. Therefore, this sequence is classified as fixation.
 
 ### Figure B3-1
 
@@ -550,9 +550,9 @@ Steps 25–61, 75–94, and 338–355
 * LCD Close → Press [i] button → Press [i] button → Power off, then on → LCD Open (Steps 25–29)
 * LCD Close → Press [i] button → Power off, then on → LCD Open (Steps 30–33)
 * LCD Close → Press DISP button once → Power off, then on → LCD Open (Steps 34–37)
-* LCD Close → Press [i] button → Press [i] button → Half-press shutter button → Power off, then on → LCD Open (Steps 89–94)
-* LCD Close → Press [i] button → Half-press shutter button → Power off, then on → LCD Open (Steps 84–88)
-* LCD Close → Press DISP button once → Half-press shutter button → Power off, then on → LCD Open (Steps 79–83)
+* LCD Close → Press [i] button → Press [i] button → Half-press → Power off, then on → LCD Open (Steps 89–94)
+* LCD Close → Press [i] button → Half-press → Power off, then on → LCD Open (Steps 84–88)
+* LCD Close → Press DISP button once → Half-press → Power off, then on → LCD Open (Steps 79–83)
 
 **Fixation occurred**
 
