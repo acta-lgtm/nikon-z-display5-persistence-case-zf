@@ -1,4 +1,4 @@
-> Published: 2026-05-17 | Last Updated: 2026-11-21
+> Published: 2026-05-17 | Last Updated: 2026-12-12
 
 # An Analysis of Display 5 (“Info”) Persistence in Nikon Z-Series Cameras: The Case of the Nikon Z f
 
@@ -24,7 +24,7 @@ As this analysis was conducted independently by a non-specialist, some terminolo
 
 Readers who want the shortest path to the core issue may begin with:
 
-- [Mechanism via State Transition Diagram](./Mechanism_via_State_Transition Diagram/README.md)
+- [Mechanism via State Transition Diagram](./Mechanism_via_State_Transition_Diagram/README.md)
 - [Insights & Hypotheses](./insights.md)
 - [Nikon Support Confirmations](./Nikon_Support_Confirmation_Notes/README.md)
 - [Post-Publication Updates](./post-publication-updates.md)
@@ -67,22 +67,200 @@ Over time, these observations revealed inconsistencies, hidden dependencies, and
 For this reason, earlier tables intentionally preserve the original coarse-grained observations, including ambiguities and apparent inconsistencies that later motivated finer-grained analyses.
 
 Ultimately, this repository is not merely a collection of transition tables, but also a chronological observational record documenting how the underlying display-state structure gradually became visible.
-
 ### 1.5 Historical Context
 
-The “Info” display in Nikon cameras has a longer and more complex interaction history than initially assumed.
+This repository focuses on observing and analyzing the switching behavior between the Info display and Live View. Accordingly, it is helpful to first examine how Nikon digital cameras have handled and evolved these two interfaces over time. Below is an overview of their progression, with a primary focus on flagship models.
 
-Early DSLR implementations already show that Info was not merely a passive shooting-information screen. For example, on the Nikon D40, the information display could also serve as an entry point for changing shooting settings, and it could be invoked automatically by several camera operations. Its relationship with the shutter button was also more nuanced than simple dismissal: the monitor was turned off while the shutter-release button was pressed, while under some settings the information display could appear again after the button was released.
 
-Across later DSLR generations, the role and interaction structure of Info continued to change. Different models used repeated operation of the INFO button, dedicated settings-access controls, and eventually the [i] button. By the D6 generation, a customizable [i]-menu interface could be presented over either an Info display or Live View.
+#### Info Display
 
-The relationship between Info and shutter-button half-press also changed in Nikon's documentation. Earlier manuals explicitly described shutter-button operation in connection with dismissing or suppressing the information display, whereas such explanations appear to become less explicit or disappear in later generations, even when similar behavior remains observable on the camera.
+On flagship DSLRs, the Info display originally served primarily as an information-checking surface. Over time, it also became a way to change settings, and by the D5 generation, that access was consolidated into the `[i]` button.
 
-These historical observations do not establish a direct implementation lineage, nor do they show that any particular EXPEED generation caused the behavior investigated in this report. The historical survey is still in progress. What is already clear, however, is that Nikon's Info interface has evolved through multiple interaction models, and that its relationship with shooting settings, Live View, the [i] menu, and shutter-button operation cannot be described as a single continuous behavior.
+<details>
+<summary><strong>DSLR Flagship Notes — Info Display</strong></summary>
 
-A separate reference document summarizes the historical changes identified so far, including Info-display invocation, settings-access methods, interaction with shutter-button half-press, and a separate investigation of the unusual relationship between white-balance adjustment and Info:
+##### D3
 
-**[Historical Evolution of Nikon Info and Setting-Adjustment Interfaces](info-display-history.md)**
+- The Info display is invoked with the `info` button.
+- Its role is primarily to display shooting information.
+- Direct settings adjustment from the Info display is not provided.
+- The Info display can be dismissed by half-pressing the shutter-release button or by pressing the `info` button.
+
+##### D3S
+
+- The Info display is invoked with the `info` button.
+- Pressing `info` while the Info display is shown provides access to 10 selectable items arranged in a 5 × 2 area at the bottom of the screen.
+- Selecting an item jumps directly to the corresponding settings screen in the MENU system.
+- The Info display can be dismissed by half-pressing the shutter-release button or by operating the `info` button again.
+
+##### D4 / D4S
+
+- The basic interaction follows the D3S model.
+- The Info display is invoked with the `info` button.
+- Pressing `info` while the Info display is shown provides access to 10 selectable items arranged in a 5 × 2 area at the bottom of the screen.
+- Selecting an item jumps directly to the corresponding settings screen in the MENU system.
+- The Info display can be dismissed by half-pressing the shutter-release button or by operating the `info` button again.
+
+##### D5
+
+- During viewfinder photography, the Info display is invoked with the `info` button.
+- During viewfinder photography, pressing the `[i]` button displays a separate full-screen menu containing eight items.
+- Settings can be changed by selecting an item from this menu.
+- Although the D5 introduced a touchscreen, the items shown on the Info display itself are not directly operated by touch.
+- The Info display can be dismissed by half-pressing the shutter-release button or by pressing `info` again.
+
+##### D6
+
+- During viewfinder photography, the Info display is invoked with the `info` button.
+- Actual-unit testing confirms that it can be dismissed either by half-pressing the shutter-release button or by pressing `info` again.
+- When the `[i]` button is pressed while the Info display is already shown, a customizable `[i]` menu consisting of 12 items arranged in a 6 × 2 grid is presented in the lower portion of the Info display.
+- During still photography, the `[i]` button can also be pressed while the Info display is not already visible. In viewfinder photography, this produces the same Info-background + [i]-menu presentation.
+- The 12 items can be customized specifically for the viewfinder-photography / Info-display context.
+- Direct touchscreen operation is supported.
+- The manual does not clearly describe how the Info display is dismissed.
+
+</details>
+
+#### Live View for Still Photography
+
+Live View followed a different path. It began primarily as a means of checking composition and focus alongside supplementary information such as grids and histograms. It also eventually gained direct access to some settings, with the `[i]` button taking on that role by the D5 generation.
+
+
+<details>
+<summary><strong>Flagship & Related DSLR Notes — Live View</strong></summary>
+
+##### D3
+
+- Live View is entered by setting the release-mode dial to `Lv` and fully pressing the shutter-release button.
+- Two modes are provided:
+  - a handheld mode using phase-detection AF;
+  - a tripod mode using contrast-detection AF.
+- In tripod mode, exposure changes can be checked by switching to exposure preview.
+- Changes in the live image and white balance are reflected in real time.
+- During Live View, repeated presses of the `info` button cycle through several display configurations. In a typical tripod-mode exposure-preview condition, when the image is not magnified, these include:
+  - information display;
+  - information display off;
+  - framing grid;
+  - information display with histogram;
+  - electronic level.
+- The electronic level was added with firmware version 2.00 and initially provided roll indication only.
+- Direct adjustment of ordinary shooting settings from the Live View screen is not supported.
+- Monitor brightness can be adjusted directly from Live View; this does not affect the recorded image.
+
+##### D3S
+
+- A dedicated `Lv` button is introduced for entering Live View on the flagship line.
+- The other basic Live View characteristics remain broadly similar to those of the D3.
+
+##### D300S — Supplemental Example, Verified on an Actual Unit
+
+The D300S is included here as a useful contemporary comparison even though it is not a flagship model.
+
+- Live View is entered with the `Lv` button.
+- It provides:
+  - a handheld mode using phase-detection AF;
+  - a tripod mode using contrast-detection AF.
+- It does not provide the same exposure-preview function described for the D3.
+- Instead, the monitor image is automatically adjusted to a brightness intended to make the subject easier to see.
+- The physical aperture remains fixed at the value established when Live View begins.
+- Repeated presses of the `info` button cycle through:
+  - information display;
+  - information display off;
+  - framing grid;
+  - electronic level.
+- Direct adjustment of ordinary shooting settings from the Live View screen is not supported.
+- Monitor brightness can be adjusted directly without affecting the recorded image.
+
+##### D4 / D4S
+
+- Live View is entered with the `Lv` button.
+- The earlier handheld/tripod Live View distinction is removed.
+- The mirror remains raised and contrast-detection AF is used.
+- Two shooting approaches are provided:
+  - one in which the shutter operates during image capture;
+  - another in which the shutter remains open and image capture is performed electronically.
+- For the first method, exposure changes must be checked using exposure preview.
+- In the electronic method, exposure changes are reflected directly without separately entering exposure preview.
+- Aperture changes are reflected in the Live View image, allowing depth-of-field changes to be observed.
+- The preview button can be used to return to maximum aperture.
+- During Live View, repeated presses of the `info` button can cycle through display configurations such as:
+  - information display;
+  - information display off;
+  - framing grid;
+  - histogram;
+  - electronic level.
+- Spot white balance becomes available during Live View, allowing a white-reference area to be selected directly from part of the screen.
+- Direct adjustment of ordinary shooting settings from the Live View screen is otherwise not yet provided.
+- Live View also provides direct adjustment of:
+  - monitor white balance;
+  - monitor brightness.
+- Monitor brightness does not affect the recorded image.
+- The relationship between monitor white balance and the recorded image depends on the selected Live View shooting mode.
+
+##### D5
+
+- Live View is entered with the `Lv` button.
+- Contrast-detection AF is used.
+- A silent-shooting option can be enabled or disabled, continuing the distinction between the two Live View shooting approaches introduced with the D4 generation.
+- Exposure-preview behavior remains broadly similar to the D4 generation.
+- Repeated presses of the `info` button cycle through display configurations such as:
+  - information display;
+  - information display off;
+  - framing grid;
+  - histogram;
+  - electronic level.
+- A touchscreen is introduced, allowing the focus position to be selected directly on the Live View image.
+- Pressing the `[i]` button during Live View displays a fixed vertical settings list as an overlay.
+- Seven items can be accessed from this list.
+- These include settings such as:
+  - silent-shooting selection;
+  - monitor white balance;
+  - monitor brightness.
+- This is an important transition: Live View is no longer only a shooting/viewing surface, but also becomes a direct entry point for changing settings.
+
+##### D6 — Verified on an Actual Unit
+
+- Live View is entered with the `Lv` button.
+- Contrast-detection AF is used.
+- Silent photography can be enabled or disabled, continuing the two-mode Live View shooting concept inherited from earlier generations.
+- Exposure-preview behavior remains broadly similar to that of the D4 generation.
+- Repeated presses of the `info` button cycle through:
+  - information display;
+  - simplified display;
+  - histogram;
+  - electronic level.
+- During still-photography Live View, pressing the `[i]` button displays the `[i]` menu as an overlay over the through-image.
+- The `[i]` menu contains 12 items arranged in a 6 × 2 grid.
+- The 12 items can be customized specifically for the Live View context.
+- Direct touchscreen operation is supported.
+- Touch operation is expanded beyond simply selecting the focus point: the camera can be configured to focus at the touched position and release the shutter when the finger is lifted.
+
+
+**Note:**
+
+- The D780 implements a hybrid AF system combining phase-detection AF and contrast-detection AF during Live View.
+- This is the same AF architecture used in the mirrorless Z 7 and Z 6.
+
+</details>
+
+
+#### Convergence of Info and Live View
+
+The D5 represents an important intermediate stage. On the D5, the same `[i]` button is used from both viewfinder-related and Live View contexts; however, the resulting interfaces are still different.
+
+On the mirrorless side, with the early Z-series cameras, including the Z7 and Z6, Nikon introduced the customizable 12-item `[i]` menu. 
+This interface was later brought back to DSLRs, including the D6 and D780.
+
+On the D6 and D780, both major display environments can therefore invoke essentially the same type of settings interface:
+
+> **Info display + `[i]` menu**  
+> **Live View + `[i]` menu**
+
+Info and Live View remain different base displays, but both can now support the same configurable interaction layer. This progression reflects how two previously distinct display environments were gradually brought under a common settings-access mechanism.
+
+In mirrorless cameras, this convergence goes further. For example, the functions historically associated with the `info` button for switching supplementary Live View information are taken over by the `DISP` button, while the dedicated `info` button disappears.
+
+This creates the historical background for the present investigation: functions that once belonged to relatively separate display environments increasingly coexist  within a common display architecture.
 
 ---
 
@@ -188,25 +366,27 @@ A supplementary check using a particular Nikon Z9 showed the same core Display 5
 Contexts are written in the following form:
 
 `Context <MonitorMode>(<AutoSwitch>; DP1-4=<enabled displays>; DP5=<ON/OFF>)`
+<details><summary><i> MonitorMode</i></summary>
 
-> MonitorMode
- 
 >- `PV` = Prioritize viewfinder (1 or 2)
 >- `AS` = Automatic display switch
 >- `MO` = Monitor only
+</details>
 
-> AutoSwitch
+<details><summary><i> AutoSwitch</i></summary>
 
 >- `O` = Automatic monitor display switch: On
 >- `OD` = Automatic monitor display switch: On (when monitor docked)
 >- `-` = Not applicable or not changed in this context
+</details>
 
-> DP1-4, DP5
+<details><summary><i> DP1-4, DP5</i></summary>
 
 >- `DP1-4=1,2,3,4` means Display 1 through Display 4 are enabled in [d19 Custom monitor shooting display].
 >- `DP1-4=1` means only Display 1 is enabled.
->- `DP1-4=none` means none of Display 1 through Display 4 is enabled.
+>- `DP1-4=none` means none of Display 2 through Display 4 is enabled (as Display 1 cannot be disabled).
 >- `DP5=ON/OFF` indicates whether Display 5 (“Info”) is enabled.
+ </details>
 
 Examples:
 
@@ -221,6 +401,7 @@ Examples:
 - **N** = Not Expected
 - **M** = Mechanically consistent, but operationally/semantically notable
 
+
 The assessment labels used in this repository are primarily based on operational expectations historically associated with Nikon DSLR cameras, particularly the long-established behavior in which half-press immediately restores a shooting-ready state from the Info display.
 
 These assessments therefore reflect practical shooting responsiveness and user-observable operational consistency, rather than assumptions regarding internal firmware implementation.
@@ -232,6 +413,7 @@ However, the currently observed Display 5 persistence behavior — including the
 It is hoped that these observations may contribute to further discussion regarding the operational semantics of Display 5 ("Info") in Nikon Z-series cameras.
 
 Furthermore, although I have found certain points that warrant revision during my verification and analysis, I have deliberately kept them as they are to respect the chronological flow of the observations.
+
 
 ---
 
