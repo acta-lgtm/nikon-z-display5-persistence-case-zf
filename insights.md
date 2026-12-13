@@ -1,6 +1,6 @@
-# Insights & Hypotheses
+> Published: 2026-06-24 | Last Updated: 2026-12-14
 
-> Published: 2026-06-24 | Last Updated: 2026-07-07
+# Insights & Hypotheses
 
 ---
 
@@ -10,9 +10,15 @@ The starting point of this repository was a personal experience with the Nikon Z
 At first, my goal was simply to understand the camera’s behavior — especially the behavior of the Info display — through detailed state-transition observations. 
 As the observations progressed, however, the issue began to appear broader than a single isolated anomaly. It seemed to touch on a wider question concerning the Nikon Z-series interface, the transition from DSLR-era operating assumptions to mirrorless display logic, and, ultimately, the identity of a camera as a photographic tool.
 
-The following discussion is based on state-transition observations using actual cameras, responses received from Nikon support, and wording found in Nikon manuals.
+The following discussion is based on state-transition observations using actual cameras, controlled perturbation tests involving Custom Setting d19 (“Custom monitor shooting display”), responses received from Nikon Support, and wording found in Nikon manuals.
 
-The support exchange with Nikon is still ongoing. The content of this document may therefore be revised as further responses are received.
+The perturbation tests systematically examined how changes to the d19 display selections affect the retention and recovery of the currently displayed or most recently displayed Display Index.
+
+Nikon Support has confirmed that, when Display 5 is selected through the normal DISP display cycle, a shutter-release button half-press does not restore a through-the-lens Live View, and the selected display can persist across power cycles. Nikon has described these behaviors as being in accordance with its specifications.
+
+However, a further question remains unresolved: how and why the Info display can appear and persist through operation sequences that do not involve explicitly selecting Display 5 via the DISP button, particularly those involving opening the LCD monitor. The relationship between these behaviors, Custom Setting d19, and the retention of display states remains under investigation.
+
+My inquiries to Nikon Support and my own behavioral investigations are therefore ongoing. This document may be revised as further findings and responses become available.
 
 ---
 
