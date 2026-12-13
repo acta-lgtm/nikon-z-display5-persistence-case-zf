@@ -103,7 +103,7 @@ Nikon Z f におけるインフォ画面の特異な挙動を説明するため�
 * `Info display (explicit DP5 route)`
 * `Info display (non-DP5 route)`
 
-詳細については、[Info-State Classification](./definitions-and-refined-info-state-classification.md#Info-StateーClassification) を参照されたい。
+詳細については、[Info-State Classification](./definitions-and-refined-info-state-classification.md#Info-State-Classification) を参照されたい。
 
 
 #### 構造上の懸念
