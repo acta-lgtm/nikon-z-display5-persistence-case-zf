@@ -241,14 +241,12 @@
 - State S43 \
   LCD monitor docked \
   Info display with [i] menu overlay persistently fixed on the LCD monitor \
-  (Temporary state before S37) \
   EVF off
     (Note: Visually, states S4, S33, S43, and S45 appear identical. See "Info-State Classification" for details.)
    
 - State S44 \
   LCD monitor open (20 degrees or more and 140 degrees or less) \
   Info display with [i] menu overlay persistently fixed on the LCD monitor \
-  (Temporary state before S38) \
   EVF off
     (Note: Visually, states S5, S34, S44, and S46 appear identical. See "Info-State Classification" for details.)
 
@@ -270,7 +268,6 @@
   Menu displayed in the EVF
 
 ### Unused or Unreachable State Definitions
-
 - **S41 and S42**  
   These states were defined as placeholders during the construction of the state model, but were not found to be reachable through the observed transition paths.
 
