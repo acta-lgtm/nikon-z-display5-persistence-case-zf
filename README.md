@@ -1,4 +1,4 @@
-> Published: 2026-05-17 | Last Updated: 2026-12-12
+> Published: 2026-05-17 | Last Updated: 2026-12-13
 
 # An Analysis of Display 5 (“Info”) Persistence in Nikon Z-Series Cameras: The Case of the Nikon Z f
 
@@ -47,11 +47,11 @@ These documents provide the main route through the issue: transition diagrams fo
 
 ### 1.2 Observed Phenomena
 
-* **Display Priority Persistence:** The "Information Display (Info)" appears to preempt or retain display priority over other operational displays under certain conditions.
-* **Recovery Path Removal Through Configuration:** Certain customizations can make standard UI-level recovery paths inaccessible without any explicit system warning.
-* **State Persistence:** The status of the "Information Display (Info)" is maintained (resumed) even after cycling the power.
-* **Inconsistency of Internal States:** Even when the visual appearance remains identical, the system's response (output) to inputs varies depending on past display history.
-* **Persistent Info Display Under Specific Modes:** Under specific conditions such as continuous shooting mode, the "Information Display (Info)" persistently occupies the entire LCD when the user's eye is removed from the viewfinder.
+- **Display Priority Persistence:** The "Information Display (Info)" appears to preempt or retain display priority over other operational displays under certain conditions.
+- **Recovery Path Removal Through Configuration:** Certain customizations can make standard UI-level recovery paths inaccessible without any explicit system warning.
+- **State Persistence:** The status of the "Information Display (Info)" is maintained (resumed) even after cycling the power.
+- **Inconsistency of Internal States:** Even when the visual appearance remains identical, the system's response (output) to inputs varies depending on past display history.
+- **Persistent Info Display Under Specific Modes:** Under specific conditions such as continuous shooting mode, the "Information Display (Info)" persistently occupies the entire LCD when the user's eye is removed from the viewfinder.
 
 ### 1.3 Target Environment
 
@@ -62,11 +62,12 @@ These documents provide the main route through the issue: transition diagrams fo
 
 The cases in this repository were developed chronologically through observation, rather than from a predefined state model.
 
-Over time, these observations revealed inconsistencies, hidden dependencies, and visually identical states exhibiting different operational behaviors. Consequently, state definitions and transition interpretations evolved throughout the investigation process.
+Over time, these observations revealed inconsistencies, hidden dependencies, and visually identical states exhibiting different operational behaviors. Consequently, state definitions, transition interpretations, and classification schemes evolved throughout the investigation process. This evolution—particularly in terms of finer-grained state definitions and specialized Info-state classifications—was most pronounced in contexts related to the Info display.
 
-For this reason, earlier tables intentionally preserve the original coarse-grained observations, including ambiguities and apparent inconsistencies that later motivated finer-grained analyses.
+For this reason, earlier tables intentionally preserve the original coarse-grained observations (Definition A), including ambiguities and apparent inconsistencies that later motivated fine-grained definitions (Definition B) and subsequent refinements to the Info-state classification itself.
 
 Ultimately, this repository is not merely a collection of transition tables, but also a chronological observational record documenting how the underlying display-state structure gradually became visible.
+
 ### 1.5 Historical Context
 
 This repository focuses on observing and analyzing the switching behavior between the Info display and Live View. Accordingly, it is helpful to first examine how Nikon digital cameras have handled and evolved these two interfaces over time. Below is an overview of their progression, with a primary focus on flagship models.
@@ -264,7 +265,7 @@ This creates the historical background for the present investigation: functions 
 
 ---
 
-## 2. Structure of Data
+## 2. Structure of Observation Records
 
 The detailed observation tables serve as the reference layer for this repository.
 
@@ -303,6 +304,7 @@ For the underlying test sequences and state labels, refer to the tables below.
 </details>
 
 ---
+
 
 ## 3. Mechanism via State Transition Diagram
 
@@ -358,7 +360,21 @@ A supplementary check using a particular Nikon Z9 showed the same core Display 5
 
 ---
 
-## 8. Appendix: Reference Definitions
+## Appendix: Reference Definitions
+
+<a id="Appendix-State-Definitions-and-Refined-Info-State-Classification"></a>
+### State Definitions (Definition B / Fine-grained) and Refined Info-State Classification
+
+This document consolidates the current baseline state definitions and classification scheme. 
+It pairs the fine-grained state definitions with the latest Info-state classification incorporating the **d19-response diagnostic dimension**.
+
+- **[State Definitions (Definition B / Fine-grained) and Refined Info-State Classification](./definitions-and-refined-info-state-classification.md)**
+
+> [!NOTE]
+> When reviewing the observation records in **2. Structure of Observation Records** (*Phase 1: Definition A* and *Phase 2: Definition B*), please refer to the definitions provided in each phase's respective `README.md`. While the **Definition B (Fine-grained)** state definitions in Phase 2 are identical to those in this reference document, its Info-State Classification is an earlier, archived version.
+
+
+---
 
 <a id="Display-Control-Context-Notation"></a>
 ### Display Control Context Notation
