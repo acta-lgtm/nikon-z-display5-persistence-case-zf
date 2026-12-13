@@ -2,6 +2,9 @@
 
 # State Definitions (Definition B / Fine-grained) and Refined Info-State Classification
 
+> [!NOTE]
+> When reviewing the observation records in **2. Structure of Observation Records** (*Phase 1: Definition A* and *Phase 2: Definition B*), please refer to the definitions provided in each phase's respective `README.md`. While the **Definition B (Fine-grained)** state definitions in Phase 2 are identical to those in this reference document, its Info-State Classification is an earlier, archived version.
+
 <a id="State-Definitions-Fine-grained"></a>
 ## 1. State Definitions
 - State S0 \
