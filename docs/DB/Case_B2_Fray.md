@@ -97,9 +97,10 @@ Example: `Context PV(OD; DP1-4=1,2,3,4; DP5=ON)`
 
 > - “Live View (with DP1)” indicates Live View with Display 1 overlay.
 
+
 > [!NOTE]
 > For detailed distinctions between visually similar Info states,
-> see "Info-State Classification" in the DB README.
+> see "[Info-State Classification](README.md#info-state-classification)"in the DB README.
 
 
 
