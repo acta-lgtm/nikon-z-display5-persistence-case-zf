@@ -104,8 +104,8 @@ In the state-transition tables in this repository, these are distinguished as:
 * `Info display (explicit DP5 route)`
 * `Info display (non-DP5 route)`
 
-For details, see [Info-State Classification](docs/DB/README.md#info-state-classification).
 For details, see [Info-State Classification](./definitions-and-refined-info-state-classification.md#Info-State-Classification).
+
 #### Structural Concern
 
 Display 1 through Display 4 are ordinary Live View shooting displays. They contain a through-image from the lens.  
