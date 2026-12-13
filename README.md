@@ -1,22 +1,25 @@
-> Published: 2026-05-17 | Last Updated: 2026-12-13
+> Published: 2026-05-17 | Last Updated: 2026-12-14
 
 # An Analysis of Display 5 (“Info”) Persistence in Nikon Z-Series Cameras: The Case of the Nikon Z f
 
-On my personal mirrorless camera, the Nikon Z f, while the Info display is on the LCD monitor, I encountered the following situations:
+On my personal mirrorless camera, the Nikon Z f, I encountered the following behaviors when the Info display was shown on the LCD monitor:
 
-* **A shutter-release button half-press fails to switch the display back to the through-the-lens image.**
-* **This state is maintained even after turning the power on/off or disconnecting the power.**
+- **A shutter-release button half-press does not restore the through-the-lens image.**
+- **The state persists even after power cycling or removing the battery.**
 
-This behavior can depart from a photographer’s natural expectations and may lead to missed photo opportunities.
+Whether these behaviors occur depends on the camera settings and the preceding sequence of operations. In some cases, they can occur unexpectedly, and promptly restoring the through-the-lens view can be difficult.
 
- Initially, I suspected this was simply a bug unique to this camera. However, following formal inquiries with Nikon Support in Japan, several of these and other Info display behaviors have been officially confirmed by the manufacturer to be exactly the same not only on the Z f but also on the Z9 and Z8. Therefore, to uncover the specific triggering conditions and identify potential workarounds, I conducted detailed behavioral observations.
+These behaviors can depart from a photographer’s natural expectations and may lead to missed photo opportunities.
+
+Initially, I suspected this was simply a bug unique to my camera. However, following formal inquiries with Nikon Support in Japan, Nikon confirmed that these behaviors are **in accordance with its specifications**. Nikon also officially confirmed that several of these and other Info display behaviors occur in the same way on the Nikon Z9 and Z8, in addition to the Z f. Therefore, to uncover the specific triggering conditions and identify potential workarounds, I conducted detailed behavioral observations.
 
 I hypothesize that the phenomena observed here represent the challenges of carrying over the “Information Display (Info)”—a feature inherited from the D-series DSLRs—into mirrorless cameras. Specifically, it may be a visible manifestation of the conflict between legacy and modern system logic, as well as the discrepancy between software consistency and human-expected behavior.
 
 Although I am a complete layman in the field of systems engineering, I share this report in the hope that it will spark meaningful discussions among experts and specialists in the community.
+
 As this analysis was conducted independently by a non-specialist, some terminology or interpretations may be incomplete.
 
-*In this repository, the term “persistence” is used operationally to describe a state in which the camera remains on, or repeatedly returns to, the Info display despite ordinary shooting-recovery operations.It reflects behavior that appears unnatural from the standpoint of consistency with long-standing Nikon shooting-operation expectations—particularly the expectation that a half-press should promptly restore a shooting-ready view.The term does not by itself imply a conclusion regarding Nikon’s internal firmware intent. *
+*In this repository, the term “persistence” is used operationally to describe a state in which the camera remains on, or repeatedly returns to, the Info display despite ordinary shooting-recovery operations. It reflects behavior that appears unnatural from the standpoint of consistency with long-standing Nikon shooting-operation expectations—particularly the expectation that a half-press should promptly restore a shooting-ready view. The term does not by itself imply a conclusion regarding Nikon’s internal firmware intent.*
 
 ---
 
