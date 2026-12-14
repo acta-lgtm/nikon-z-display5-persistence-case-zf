@@ -383,8 +383,13 @@ For persistent Info states, the same diagnostic procedure is applied after the p
 | S21 | Info display (explicit DP5 route; DP5 ON) | Docked | On | Y | N | N | Y | **Y** | |
 | S34 | Info display (explicit DP5 route; DP5 ON)<br>with `[i]` menu | Open | On | Y | N | Y | Y | **Y** | Display-cycle Info → press `[i]` |
 | S33 | Info display (explicit DP5 route; DP5 ON)<br>with `[i]` menu | Docked | On | Y | N | Y | Y | **Y** | Display-cycle Info → press `[i]` |
+| S44 | Info display (non-DP5 route; DP5 ON)<br>with `[i]` menu | Open | On | N | Y | Y | Y | **Y** | |
+| S43 | Info display (non-DP5 route; DP5 ON)<br>with `[i]` menu | Docked | On | N | Y | Y | Y | **Y** |  |
 | S38 | Info display (persistent fixation) | Open | Don't care | Don't care | Don't care | N | Y | **Y** | |
 | S37 | Info display (persistent fixation) | Docked | Don't care | Don't care | Don't care | N | Y | **Y** | |
 
 ---
+</ul>
+
+
 
