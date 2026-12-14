@@ -62,7 +62,8 @@ These documents provide the main route through the issue: transition diagrams fo
 - **Supplementary Device:** Nikon Z9 (Firmware: [ C: Ver. 4.00 ]) Procured for testing, Nikon D6
 
 ### 1.4 Notes on the Observation Process
-
+<ul>
+  
 The cases in this repository were developed chronologically through observation, rather than from a predefined state model.
 
 Over time, these observations revealed inconsistencies, hidden dependencies, and visually identical states exhibiting different operational behaviors. Consequently, state definitions, transition interpretations, and classification schemes evolved throughout the investigation process. This evolution—particularly in terms of finer-grained state definitions and specialized Info-state classifications—was most pronounced in contexts related to the Info display.
@@ -70,13 +71,16 @@ Over time, these observations revealed inconsistencies, hidden dependencies, and
 For this reason, earlier tables intentionally preserve the original coarse-grained observations (Definition A), including ambiguities and apparent inconsistencies that later motivated fine-grained definitions (Definition B) and subsequent refinements to the Info-state classification itself.
 
 Ultimately, this repository is not merely a collection of transition tables, but also a chronological observational record documenting how the underlying display-state structure gradually became visible.
+</ul>
 
 ### 1.5 Historical Context
-
+<ul>
 This repository focuses on observing and analyzing the switching behavior between the Info display and Live View. Accordingly, it is helpful to first examine how Nikon digital cameras have handled and evolved these two interfaces over time. Below is an overview of their progression, with a primary focus on flagship models.
+</ul>
 
+- **Info Display**
 
-#### Info Display
+<ul>
 
 On flagship DSLRs, the Info display originally served primarily as an information-checking surface. Over time, it also became a way to change settings, and by the D5 generation, that access was consolidated into the `[i]` button.
 
@@ -124,9 +128,12 @@ On flagship DSLRs, the Info display originally served primarily as an informatio
 - The manual does not clearly describe how the Info display is dismissed.
 
 </details>
+</ul>
 
-#### Live View for Still Photography
+- **Live View for Still Photography**
 
+<ul>
+  
 Live View followed a different path. It began primarily as a means of checking composition and focus alongside supplementary information such as grids and histograms. It also eventually gained direct access to some settings, with the `[i]` button taking on that role by the D5 generation.
 
 
@@ -246,9 +253,11 @@ The D300S is included here as a useful contemporary comparison even though it is
 - This is the same AF architecture used in the mirrorless Z 7 and Z 6.
 
 </details>
+</ul>
 
+- **Convergence of Info and Live View**
 
-#### Convergence of Info and Live View
+<ul>
 
 The D5 represents an important intermediate stage. On the D5, the same `[i]` button is used from both viewfinder-related and Live View contexts; however, the resulting interfaces are still different.
 
@@ -265,6 +274,8 @@ Info and Live View remain different base displays, but both can now support the 
 In mirrorless cameras, this convergence goes further. For example, the functions historically associated with the `info` button for switching supplementary Live View information are taken over by the `DISP` button, while the dedicated `info` button disappears.
 
 This creates the historical background for the present investigation: functions that once belonged to relatively separate display environments increasingly coexist  within a common display architecture.
+
+</ul>
 
 ---
 
