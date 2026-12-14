@@ -24,19 +24,33 @@ My inquiries to Nikon Support and my own behavioral investigations are therefore
 
 ## Critical Issues
 
-The concerns investigated in this repository all relate to the behavior of the Info display during still photography.
+The concerns investigated in this repository relate to two distinct but interconnected aspects of the Info display during still photography: the behavior following the explicit selection of Display 5, and unexpected Info display transitions occurring through other operational paths.
 
-* **Failure to recover through shutter-button half-press**
-  Under certain conditions, half-pressing the shutter button does not restore Live View. The LCD monitor remains fixed on the Info display.
+### 1. Behavior Following Explicit Selection of Display 5
 
-* **Loss of immediate Live View recovery without warning**
-  Under certain customization conditions, the camera can enter a state in which immediate recovery to Live View becomes difficult, without any warning from the system.
+- **Failure to restore Live View through shutter-release button half-press**
 
-* **Persistence across power cycling and battery removal**
-  Under certain conditions, the LCD display state is not reset by power cycling or even by removing the battery. The Info display can persist as if retained across power states.
+  When Display 5 is selected through the normal DISP display cycle, a shutter-release button half-press does not restore the through-the-lens Live View. Even when used to exit menus or playback, the half-press can return the LCD monitor to the Info display.
 
-* **Loss of predictability**
-  The outcome of an operation can be difficult to predict from the current visible screen alone. This is especially apparent in behaviors involving the Info display, where visually similar states may lead to different subsequent transitions.
+- **Persistence across power cycling and battery removal**
+
+  Once Display 5 has been selected, the camera can return to the Info display even after power cycling or battery removal. These operations do not necessarily reset the selected display to a through-the-lens Live View.
+
+### 2. Unexpected Info Display Transitions and Recovery Behavior
+
+- **Unintended transitions to the Info display**
+
+  Under certain conditions, the Info display can appear without the photographer explicitly selecting Display 5 through the normal DISP display cycle. In particular, operation sequences involving the [i] button and opening the LCD monitor can result in an unexpected transition to the Info display, which may subsequently persist.
+
+- **Loss of immediate Live View recovery without warning**
+
+  Under certain customization settings, an unexpected transition to the Info display can leave the photographer unable to promptly restore the through-the-lens Live View through ordinary shooting-recovery operations. The camera provides no explicit warning that such a recovery difficulty may arise.
+
+- **History-dependent behavior and loss of predictability**
+
+  The resulting display state can depend not only on the current settings but also on the preceding sequence of operations. Visually similar states may lead to different subsequent transitions, making it difficult to predict the outcome from the currently visible screen alone.
+
+These two aspects are closely related but raise different questions. The first concerns the implications of the Display 5 selection and persistence behavior confirmed by Nikon Support as being in accordance with its specifications. The second concerns how the Info display can appear, persist, and affect recovery through operational paths other than explicit Display 5 selection via DISP. The mechanisms underlying these relationships remain under investigation.
 
 ---
 
