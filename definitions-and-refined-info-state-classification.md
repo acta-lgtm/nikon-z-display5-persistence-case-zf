@@ -1,4 +1,4 @@
-> Published: 2026-12-13 | Last Updated: 2026-12-1３
+> Published: 2026-12-13 | Last Updated: 2026-12-15
 
 # State Definitions (Definition B / Fine-grained) and Refined Info-State Classification
 
@@ -246,7 +246,6 @@
    
 - State S44 \
   LCD monitor open (20 degrees or more and 140 degrees or less) \
-  Info display with [i] menu overlay persistently fixed on the LCD monitor \
   EVF off
     (Note: Visually, states S5, S34, S44, and S46 appear identical. See "Info-State Classification" for details.)
 
@@ -345,9 +344,9 @@ After Display 5 is disabled in d19, the first subsequently displayed shooting sc
 If the monitor remains off immediately after MENU is exited because the LCD is docked, the “first subsequently displayed screen” means the screen shown when the LCD is next opened.
 
 ---
-### Info-State Classification
+## Info-State Classification
 
-#### Display 5 Enabled
+### Display 5 Enabled
 
 | State No. | LCD Status [State Transition Table] | LCD | DP5 | Display 5 route | non-Display 5 route | with `[i]` menu | Info persistent | Display 1 after<br> disabling DP5 in d19? | Note |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
@@ -358,11 +357,11 @@ If the monitor remains off immediately after MENU is exited because the LCD is d
 
 ---
 
-#### Display 5 Disabled
+### Display 5 Disabled (1): Info Entered with the LCD Docked
 
 For the following states, Display 5 is disabled **before** the Info state is entered.
 
-A known Display \(i\), where \(i \neq 1,5\), is first selected. Info is then invoked through the applicable non-Display 5 route while the LCD is docked.
+A known Display \(j\), where \(j \neq 1,5\), is first selected. Info is then invoked through the applicable non-Display 5 route while the LCD is docked.
 
 The LCD is subsequently opened, and the resulting display is observed.
 
@@ -370,10 +369,34 @@ The LCD is subsequently opened, and the resulting display is observed.
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | S40 | Info display (non-DP5 route; DP5 OFF) | Docked | Off | N | Y | N | N | **Y** | |
 | S45 | Info display (non-DP5 route; DP5 OFF)<br>with `[i]` menu | Docked | Off | N | Y | Y | N | **Y** | |
+---
+
+### Display 5 Disabled (2): Info Entered with the LCD Open
+
+**Context:** `PV(O; DP1-4=1,2,3,4; DP5=OFF)`
+
+In this context, the Info display and the Info display with the [i] menu can both appear while Display 5 is disabled.
+
+The following states are observed with the LCD open.
+
+| State No. | LCD Status [State Transition Table] | LCD | DP5 | Entry operation | With [i] menu | Info persists after half-press? |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| S39 | Info display (DP5 OFF) | Open | Off | DISP | N | N |
+| S46 | Info display with [i] menu (DP5 OFF) | Open | Off | [i] button | Y | N |
+
+**Observed transitions**
+
+1. Open LCD → Press DISP once → Info (S39) → Half-press → Info disappears.
+2. Open LCD → Press [i] → Info with [i] menu (S46) → Half-press → Info disappears.
+3. Open LCD → Press [i] → Info with [i] menu (S46) → Press [i] again → Info → Half-press → Info disappears.
+
+These observations demonstrate that Info-related display states can exist even when Display 5 is disabled, without necessarily persisting after a shutter-release button half-press.
+
+Under this context, the same d19 perturbation test cannot be performed while the LCD is open. Nevertheless, the existence of these states and their observed recovery behavior can be confirmed independently of that test.
 
 ---
 
-#### Persistent Fixation
+### Persistent Fixation
 
 For persistent Info states, the same diagnostic procedure is applied after the persistent state has already been established.
 
@@ -389,7 +412,11 @@ For persistent Info states, the same diagnostic procedure is applied after the p
 | S37 | Info display (persistent fixation) | Docked | Don't care | Don't care | Don't care | N | Y | **Y** | |
 
 ---
-</ul>
 
+### Visual Index of Info-Related States
+
+This figure illustrates visual examples corresponding to the State IDs in the Info-State Classification table.
+
+![Visual Index of Info-Related States](<Visual Index of Info-Related States.svg>)
 
 
