@@ -1,4 +1,4 @@
-> Created: 2026-07-04 | Published: 2026-07-04 | Last Updated: 2026-12-16
+> Created: 2026-07-04 | Published: 2026-07-04 | Last Updated: 2026-12-17
 
 # post-publication-updates
 
@@ -6,7 +6,11 @@
 *Note: Multiple responses contained statements indicating that inquiries were confirmed with other departments. Therefore, it can be judged that some of these responses were not made by the support desk alone.*
 
 ---
+
+# "During shooting" and "Shooting display"
+
 ---
+
 ## 2026-07-03 - Nikon Support Response Regarding Terminology Definitions
 
 ### Background and Motivation
@@ -32,8 +36,8 @@ Regarding this statement, a request was made to Nikon to provide detailed intern
 ### Relevant response
 After checking with the relevant department, Nikon stated that no publicly available definition could be provided for the relevant terminology. 
 
----
----
+
+--
 
 ## 2026-08-08 - Nikon support response regarding case-by-case classificationFollowing the previous inquiry, additional clarifications were sought regarding specific operational scenarios.
 
@@ -328,77 +332,138 @@ This means that, under Nikon’s classification, the camera can move from a non-
 
 
 ---
----
+
 
 ## 2026-11-01 - Summary of Q01–Q09: Cross-Case Findings
 
-Following the inquiries under specific conditions, additional inquiries Q01 through Q09 were made. The main findings obtained from these questions are summarized below.
+Following the earlier inquiries concerning specific operational scenes, a further series of questions, Q01 through Q09, was submitted to Nikon Support. The main findings obtained from these questions are summarized below.
 
-These questions were not intended to define Nikon’s internal firmware logic. Rather, they were intended to clarify how Nikon Support classifies observable display states under specific, reproducible operating conditions.
+These questions were not intended to determine Nikon’s internal firmware logic. Rather, their purpose was to clarify how Nikon Support classifies observable display states under specific, reproducible operating conditions.
 
-A key result is that the terms “during shooting,” “shooting display,” “Info display,” “Live View,” and “not applicable” do not form a simple hierarchy. In particular, Nikon Support’s responses show that:
-
-- Display 5 / Info can be included in the custom monitor shooting-display system, while still being classified as neither “during shooting” nor a “shooting display.”
-- A state may contain a real-time through-the-lens image and still not be classified as a “shooting display” when certain setting-adjustment overlays are present.
-- Conversely, Display 5 / Info contains no through-the-lens image, yet it can be retained or restored as the active display state before, during, or after shooting-related operations.
-- The camera can physically record images while the LCD state before and after exposure is classified as neither “during shooting” nor a “shooting display.”
-
-
-
+### Summary of Nikon Support Responses to Q01–Q09
 
 ### Q01–Q09 Overview
 
 | Question | Main topic | Main finding |
 |---|---|---|
-| **Q01**<br>`2026-07-31` | Relationship between “during shooting” and “shooting display” | Nikon Support initially stated that “during shooting” and having a “shooting display” are mutually equivalent without exception (outside exposure, playback, and menu states). However, later answers introduced exceptions and qualifications. |
-| **Q02**<br>`2026-07-31` | Display 5 / Info | Display 5 / Display 5 / Info (controlled by custom setting d19) and the manual’s “Info display” in still-photo mode are mutually equivalent without exception, yet Display 5 / Info is classified as neither “during shooting” nor a “shooting display.” |
+| **Q01**<br>`2026-07-31` | Relationship between “during shooting” and “shooting display” | Nikon Support indicates that “during shooting” corresponds to the presence of a “shooting display” without exception (outside exposure, playback, and menu operations). |
+| **Q02**<br>`2026-07-31` | Display 5 / Info | Display 5 / Info (controlled by custom setting d19) corresponds to the manual’s “Info display” in still-photo mode without exception, yet it is classified as neither “during shooting” nor a “shooting display.”|
 | **Q03–Q06**<br>`2026-08-10` | Live View, shooting display, and i-menu | Having a “shooting display” and displaying Live View are mutually equivalent without exception, while “shooting display” and “Info display” are mutually exclusive. “i-menu screen” refers only to the i-menu portion/operation area. When the i-menu is overlaid, the overall state falls into none of the main display categories—and the underlying Live View is no longer treated as a shooting display, nor is the underlying Info treated as Display 5 / Info.|
-| **Q07**<br>`2026-08-19` | Live View, through-image, and shooting display | Nikon Support defined “Live View” as the real-time sensor image and confirmed it is required for a “shooting display.” However, once overlays outside Display 1–4 (such as the i-menu or Fn-assigned white-balance/metering-mode adjustments) appear, the whole display is classified as neither “Live View” nor a “shooting display”—even though the underlying real-time feed is still treated as a “through-image.”|
-| **Q08**<br>`2026-09-17` | Display 1 and temporary shooting overlays | Display 1 (including half-press), virtual horizon, and exposure-compensation adjustments remain both “during shooting” and a “shooting display.” However, metering-mode or white-balance adjustment overlays disqualify the state from being a “shooting display” (as “states in which settings are being changed” are excluded)—yet they remain classified as “during shooting,” breaking Q01’s equivalence. Furthermore, Nikon Support defined “during shooting” as ”a state in which the user can shoot while viewing the subject” and stated it is judged separately from “shooting display,” while simultaneously claiming both rely on the exact same criteria. |
-| **Q09**<br>`2026-10-01` | Manual-focus lens, focus peaking, and white-balance overlay | With a non-CPU manual lens (all Display 1 items off) and a white-balance adjustment overlay active, the through-image, focus peaking responding to the focus ring, manual focusing, and shutter release all remain functional. However, this state is still disqualified from being a “shooting display” (as “a state in which settings are being changed does not constitute a shooting display”). Furthermore, Nikon Support stated that it also fails to meet the criterion they gave for “during shooting” in Q08—“a state in which the user can shoot while viewing the subject”—and further defined the condition for being “a state in which the user can shoot while viewing the subject” as “a state in which the subject is visible as the main.” |
+| **Q07**<br>`2026-08-19` | Live View, through-image, and shooting display | Nikon Support described “Live View” as the real-time sensor image and confirmed that it is required for a “shooting display.” However, once overlays outside Display 1–4 (such as the i-menu or Fn-assigned white-balance or metering-mode adjustments) appear, the overall display is classified as neither “Live View” nor a “shooting display”—even though the underlying real-time feed is still treated as a “through-image.”|
+| **Q08**<br>`2026-09-17` | Display 1 and temporary shooting overlays | Display 1 (including half-press), virtual horizon, and exposure-compensation adjustments remain both “during shooting” and a “shooting display.” However, metering-mode or white-balance adjustment overlays disqualify the state from being a “shooting display” (as “states in which settings are being changed” are excluded)—yet they remain classified as “during shooting,” breaking the correspondence indicated in Q01. Furthermore, Nikon Support described “during shooting” in terms of “a state in which the user can shoot while viewing the subject”.|
+| **Q09**<br>`2026-10-01` | Manual-focus lens, focus peaking, and white-balance overlay | With a non-CPU manual lens (all Display 1 items off) and a white-balance adjustment overlay active, the through-image, focus peaking responding to the focus ring, manual focusing, and shutter release all remain functional. However, this state is still disqualified from being a “shooting display” (as “a state in which settings are being changed does not constitute a shooting display”). Furthermore, Nikon Support stated that it also fails to meet the description they gave for “during shooting” in Q08—“a state in which the user can shoot while viewing the subject”—and further explained that this condition means “a state in which the subject is mainly visible.” |
 
 
-### Main Pattern
+### Finding 1: Relationships Among Display Content, Camera Operation, and State Classification
 
-Across Q01–Q09, the most important pattern is not merely that some states are classified differently. The important point is that the classifications do not map cleanly onto the photographer’s task state.
+There is no simple one-to-one correspondence between what the LCD displays, what the camera can do, and how Nikon Support classifies the state.
 
-For a photographer, the practical questions are:
+In particular, Nikon Support’s responses, together with the corresponding operational observations, show that:
 
-- Is the subject visible?
-- Can composition be confirmed?
+- Display 5 / Info is included in the custom monitor shooting-display system, while the displayed Info screen is classified as neither “during shooting” nor a “shooting display.”
+
+- A state may contain a real-time through-the-lens image and still not be classified as a “shooting display” when certain setting-adjustment overlays are present.
+
+- Conversely, Display 5 / Info contains no through-the-lens image, yet it can remain on the LCD or be restored as the continuing display, rather than merely appearing as a temporary screen during an operation. This behavior can occur before, during, or after shooting-related operations.
+
+- The camera can physically record images while the LCD state before and after exposure is classified as neither “during shooting” nor a “shooting display.”
+
+### Finding 2: Mismatch Between State Classification and the Photographer’s Task
+
+Across Q01–Q09, an important pattern emerges. The issue is not merely that certain display states receive different classifications, but that these classifications do not map cleanly onto the photographer’s actual task state.
+
+For a photographer, the practical questions include:
+
+- Is the subject visible, and can the intended composition be confirmed?
 - Can focus be confirmed?
+- Can exposure and white balance be checked and adjusted?
 - Can the shutter be released?
-- Does half-press return the camera to a subject-visible shooting state?
+- Does a shutter-release button half-press restore a subject-visible shooting display?
 
-Nikon Support’s classifications do not always follow these task-oriented criteria. For example, Display 5 / Info is classified as neither “during shooting” nor a “shooting display,” yet it can remain active before and after exposure and be restored as the LCD display state. Conversely, some states in which a visible through-image, usable focusing aids,  and shutter release are all functional may still be classified as not being a “shooting display” when a setting-adjustment overlay is present.
+Nikon Support’s classifications do not always correspond to these task-oriented criteria.
 
+For example, Display 5 / Info is classified as neither “during shooting” nor a “shooting display,” yet it can remain on the LCD before and after exposure and be restored as the continuing display.
 
+Conversely, some states in which a real-time through-the-lens image is visible, focusing aids remain usable, and the shutter can be released are nevertheless classified as not being a “shooting display” when a setting-adjustment overlay is present.
+
+Thus, knowing how Nikon Support classifies a display state does not necessarily tell the photographer whether the subject can be viewed, whether a photograph can be taken, or what display will appear when shooting operations are resumed.
 
 ### Relation to the Observed Scenes
 
-The case-by-case scenes above illustrate these classifications in operational form.
+The previously documented scenes provide concrete operational examples of these findings.
 
-In SCENE 0.0, Nikon Support explicitly classified Display 5 / Info as neither “during shooting” nor a “shooting display,” while also confirming that it is the Display 5 / Info screen included in the custom monitor shooting-display system.
+- **SCENE 0.0 — Classification of Display 5 / Info**
 
-In SCENE 2.2, Display 5 / Info can still appear even when Display 5 is disabled in d19. However, under that setting, opening the LCD monitor returns the camera to Live View Display 1. This suggests that disabling Display 5 does not eliminate the Info display as a screen type; rather, it changes whether that Info state is retained as the LCD-open display target.
+  Nikon Support explicitly classified Display 5 / Info as neither “during shooting” nor a “shooting display,” while confirming that the screen is Display 5 / Info, included in the custom monitor shooting-display system.
 
-In SCENE 3, the camera is physically performing continuous shooting, yet the LCD state can be classified as neither “during shooting” nor a “shooting display” when Display 5 / Info is active.
+- **SCENE 2.2 — Info Display with Display 5 Disabled**
 
-In SCENE 4, Display 5 / Info can replace the LCD composition-support display during a multiple-exposure sequence, even though the EVF correctly shows the through-the-lens view with the previous exposure superimposed.
+  Display 5 / Info can still appear even when Display 5 is disabled in d19. Under the tested conditions, however, opening the LCD monitor restores Live View Display 1.
 
-In SCENE 5.2, a photograph can be taken from a Display 5 / Info state that Nikon classifies as neither “during shooting” nor a “shooting display.” After exposure, the camera returns to Display 5 / Info, while the recorded file is nevertheless classified as a captured image.
+  This suggests that disabling Display 5 does not eliminate Info as a display type. Instead, the setting affects whether that Info state is retained as the display target when the LCD is opened.
 
+- **SCENE 3 — Continuous Shooting**
+
+  The camera physically performs continuous shooting while Display 5 / Info is active on the LCD. Nevertheless, Nikon Support classifies that LCD state as neither “during shooting” nor a “shooting display.”
+
+- **SCENE 4 — Multiple Exposure**
+
+  During a multiple-exposure sequence, Display 5 / Info can appear on the LCD in place of a composition-capable Live View, even though the EVF correctly displays the through-the-lens image with the previous exposure superimposed.
+
+- **SCENE 5.2 — Exposure from an Info State**
+
+  A photograph can be recorded while the LCD shows Display 5 / Info, a state classified by Nikon Support as neither “during shooting” nor a “shooting display.” After exposure, the LCD returns to Display 5 / Info rather than a through-the-lens Live View.
+
+### Inconsistencies and Tensions in Nikon Support's Explanations
+
+Beyond the mismatch between display classifications and observable camera behavior, several responses raise questions about the consistency of the terminology and criteria used by Nikon Support.
+
+**1. Relationship between “during shooting” and “shooting display” — Q01 versus Q08/Q09**
+
+In Q01, Nikon Support indicated that, outside the stated exceptions such as exposure, playback, and menu operations, a state classified as “during shooting” corresponds to the presence of a “shooting display.”
+
+However, in Q08 and Q09, Nikon Support classified states involving white-balance adjustment overlays as:
+
+- “During shooting”: Yes
+- “Shooting display”: No
+
+These responses raise a question about whether the relationship established in Q01 applies consistently to the subsequently examined states.
+
+**2. Definition of “during shooting” — Q08.8-8, Q09.13, and Q09.17**
+
+In Q08.8-8, Nikon Support described “during shooting” (「撮影時」) in terms of being in a state where the subject can be viewed while taking photographs (「被写体を見ながら撮影できる状態」).
+
+In Q09.13, Nikon Support further explained that this expression means a state in which the subject is mainly visible (「被写体がメインで見えている状態」).
+
+However, in Q09.17, Nikon Support acknowledged the existence of a state classified as:
+
+- “A state in which the subject can be viewed while taking photographs”: No
+- “During shooting”: Yes
+
+This raises a more direct question about the consistency of the explanation given in Q08.8-8. If the ability to view the subject while taking photographs defines “during shooting,” how can a state that does not satisfy that condition nevertheless be classified as “during shooting”?
+
+Taken together, these responses suggest that Nikon Support’s terminology has not been explained through a single, consistently applicable set of criteria.
+
+These inconsistencies concern the explanations and classifications provided by Nikon Support. They do not, by themselves, establish any inconsistency in Nikon’s internal firmware implementation.
 
 ### Interpretation
 
-These answers suggest that the central issue is not simply whether Display 5 / Info is called a “shooting display.” Nikon Support repeatedly classified Display 5 / Info as not being a shooting display.
+These findings suggest that the central issue is not simply whether Display 5 / Info is called a “shooting display.” Nikon Support has repeatedly classified Display 5 / Info as not being a shooting display.
 
-The operational issue is different: Display 5 / Info, despite having no through-the-lens image and not being classified as a shooting display, can still behave as a retained or restored display state in contexts where the photographer expects to return to a subject-visible shooting state.
+The operational issue is different.
 
-In other words, the problem lies in the mismatch between:
+Despite containing no through-the-lens image and not being classified as a shooting display, Display 5 / Info can remain on the LCD or be restored as the continuing display in situations where the photographer expects to return to a subject-visible shooting state.
 
-- the display classification used in support responses;
-- the retained display state used by the camera;
-- and the photographer’s task expectation that half-press, LCD opening, EVF return, or post-exposure recovery should restore a composition-capable display.
+The resulting mismatch involves three distinct aspects:
 
-This mismatch is the basis for the Display 5 / Info persistence problem discussed in this report.
+- **State classification:** How Nikon Support describes and categorizes the displayed screen.
+- **Display retention and recovery:** Which display remains visible or reappears after operations such as shutter-release button half-press, LCD opening, EVF use, or exposure.
+- **Photographer expectations:** Whether those operations restore a composition-capable display that enables the photographer to continue working with the subject.
+
+The observed persistence problem arises where these aspects fail to align from the photographer’s perspective.
+
+The inconsistencies in terminology and classification identified above further complicate the task of understanding and explaining this behavior.
+
+This analysis does not establish the internal mechanism responsible for the observed transitions. Rather, it identifies the gap between observable camera behavior, the explanations provided by Nikon Support, and the requirements of photography as a practical task.
+
+That gap is central to the Display 5 / Info persistence problem examined in this report.
