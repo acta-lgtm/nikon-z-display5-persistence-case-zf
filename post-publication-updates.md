@@ -1,4 +1,4 @@
-> Created: 2026-07-04 | Published: 2026-07-04 | Last Updated: 2026-12-17
+> Created: 2026-07-04 | Published: 2026-07-04 | Last Updated: 2026-12-20
 
 # post-publication-updates
 
@@ -62,8 +62,7 @@ The table below details the responses from Nikon support for each operational st
 
 </details>
 
-#### Confirmation Results 
-*Confirmed on: 2026-07-09*
+#### Confirmation Results (2026-07-09)
 
 | Sequence / Operation | Display State | Q1. Is it “during shooting”? | Q2. Is it "shooting display" in manual? | Q3. Is it Display 5 / Info display? | Q4/Q5. Classification in manual / Change |
 | :-- | :-- | :--: | :--: | :--: | :-- |
@@ -92,8 +91,7 @@ Nikon support explicitly stated that Display 5 / Info is not classified as “du
 
 </details>
 
-#### Confirmation Results
-*Confirmed on: 2026-07-10*
+#### Confirmation Results (2026-07-10)
 
 | Sequence / Operation | Display State | Q1. Is it "during shooting"? | Q2. Is it "shooting display" in manual? | Q3. Question 3 | Q4/Q5. Classification in manual / Change |
 | :-- | :-- | :--: | :--: | :--: | :-- |
@@ -118,8 +116,7 @@ Nikon support explicitly stated that Display 5 / Info is not classified as “du
 
 </details>
 
-#### Confirmation Results
-*Confirmed on: 2026-07-14*
+#### Confirmation Results (2026-07-14)
 
 | Sequence / Operation | Display State | Q1. Is it "during shooting"? | Q2. Is it "shooting display" in manual? | Q3. Question 3 | Q4/Q5. Classification in manual / Change |
 | :-- | :-- | :--: | :--: | :--: | :-- |
@@ -147,8 +144,8 @@ Nikon support confirmed that, after pressing the [i] button and then half-pressi
 
 </details>
 
-#### Confirmation Results
-*Confirmed on: 2026-07-17*
+#### Confirmation Results (2026-07-17)
+
 
 | Sequence / Operation | Display State | Q1. Is it "during shooting"? | Q2. Is it "shooting display" in manual? | Q3. Question 3 | Q4/Q5. Classification in manual / Change |
 | :-- | :-- | :--: | :--: | :--: | :-- |
@@ -173,8 +170,7 @@ Nikon support confirmed that, after pressing the [i] button and then half-pressi
 
 </details>
 
-#### Confirmation Results
-*Confirmed on: 2026-07-17*
+#### Confirmation Results (2026-07-17)
 
 | Sequence / Operation | Display State | Q1. Is it "during shooting"? | Q2. Is it "shooting display" in manual? | Q3. Question 3 | Q4/Q5. Classification in manual / Change |
 | :-- | :-- | :--: | :--: | :--: | :-- |
@@ -204,8 +200,7 @@ This suggests that disabling Display 5 does not eliminate the Info display as a 
 
 </details>
 
-#### Confirmation Results
-*Confirmed on: 2026-07-23*
+#### Confirmation Results (2026-07-23)
 
 | Sequence / Operation | Display State | Q1. Is it "during shooting"? | Q2. Is it "shooting display" in manual? | Q3. Question 3 | Q4/Q5. Classification in manual / Change |
 | :-- | :-- | :--: | :--: | :--: | :-- |
@@ -227,6 +222,9 @@ However, when the photographer moves their eye away from the viewfinder while co
 
 This creates a significant terminology problem. The camera is physically performing continuous shooting, yet the displayed state is classified as not “during shooting” and not a “shooting display.” The classification therefore appears to depend not on whether shooting is actually in progress, but on which display state is currently active.
 
+- ![Continuous Shooting Concept Diagram](./ContinuousShootingConceptDiagram.svg)
+
+
 ---
 
 ### SCENE 4 Multiple exposure
@@ -243,8 +241,7 @@ This creates a significant terminology problem. The camera is physically perform
 
 </details>
 
-#### Confirmation Results
-*Confirmed on: 2026-07-28*
+#### Confirmation Results (2026-07-28)
 
 | Sequence / Operation | Display State | Q1. Is it "Shooting Mode"? | Q2. Is it "Shooting Display" in manual? | Q3. Is it Display 5 / Info display? | Q4/Q5. Classification in manual / Change |
 | :-- | :-- | :--: | :--: | :--: | :-- |
@@ -282,8 +279,7 @@ Thus, the issue is not merely that the Info screen appears. The issue is that Di
 
 </details>
 
-#### Confirmation Results
-*Confirmed on: 2026-07-29*
+#### Confirmation Results (2026-07-29)
 
 | Sequence / Operation | Display State | Q1. Is it "Shooting Mode"? | Q2. Is it "Shooting Display" in manual? | Q3. Question 3 | Q4/Q5. Classification in manual / Change |
 | :-- | :-- | :--: | :--: | :--: | :-- |
@@ -309,8 +305,7 @@ Thus, the issue is not merely that the Info screen appears. The issue is that Di
 
 </details>
 
-#### Confirmation Results
-*Confirmed on: 2026-07-29*
+#### Confirmation Results (2026-07-29)
 
 | Sequence / Operation | Display State | Q1. Is it "Shooting Mode"? | Q2. Is it "Shooting Display" in manual? | Q3. Question 3 | Q4/Q5. Classification in manual / Change |
 | :-- | :-- | :--: | :--: | :--: | :-- |
