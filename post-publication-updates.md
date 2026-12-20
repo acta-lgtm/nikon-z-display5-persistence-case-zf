@@ -348,7 +348,10 @@ These questions were not intended to determine Nikon’s internal firmware logic
 | **Q08**<br>`2026-09-17` | Display 1 and temporary shooting overlays | Display 1 (including half-press), virtual horizon, and exposure-compensation adjustments remain both “during shooting” and a “shooting display.” However, metering-mode or white-balance adjustment overlays disqualify the state from being a “shooting display” (as “states in which settings are being changed” are excluded)—yet they remain classified as “during shooting,” breaking the correspondence indicated in Q01. Furthermore, Nikon Support described “during shooting” in terms of “a state in which the user can shoot while viewing the subject”.|
 | **Q09**<br>`2026-10-01` | Manual-focus lens, focus peaking, and white-balance overlay | With a non-CPU manual lens (all Display 1 items off) and a white-balance adjustment overlay active, the through-image, focus peaking responding to the focus ring, manual focusing, and shutter release all remain functional. However, this state is still disqualified from being a “shooting display” (as “a state in which settings are being changed does not constitute a shooting display”). Furthermore, Nikon Support stated that it also fails to meet the description they gave for “during shooting” in Q08—“a state in which the user can shoot while viewing the subject”—and further explained that this condition means “a state in which the subject is mainly visible.” |
 
+   ![Q03-09 Simplified Overview](./Q03-09SimplifiedOverview.svg)
 
+---
+   
 ### Finding 1: Relationships Among Display Content, Camera Operation, and State Classification
 
 There is no simple one-to-one correspondence between what the LCD displays, what the camera can do, and how Nikon Support classifies the state.
