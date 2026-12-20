@@ -222,7 +222,7 @@ However, when the photographer moves their eye away from the viewfinder while co
 
 This creates a significant terminology problem. The camera is physically performing continuous shooting, yet the displayed state is classified as not “during shooting” and not a “shooting display.” The classification therefore appears to depend not on whether shooting is actually in progress, but on which display state is currently active.
 
-- ![Continuous Shooting Concept Diagram](./ContinuousShootingConceptDiagram.svg)
+   ![Continuous Shooting Concept Diagram](./ContinuousShootingConceptDiagram.svg)
 
 
 ---
